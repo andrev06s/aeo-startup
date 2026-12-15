@@ -1,0 +1,19 @@
+# Livro com direitos autorais: fica só no computador
+01 Material/*.pdf
+01 Material/*.epub
+
+# Dados de clientes e conversas (LGPD): nunca subir
+**/Clientes/
+*.ogg
+*.opus
+
+# Senhas e chaves
+.env
+.env.*
+
+# Lixo do sistema
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
+.claude/
