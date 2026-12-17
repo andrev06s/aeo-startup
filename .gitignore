@@ -17,3 +17,7 @@ Thumbs.db
 .DS_Store
 ~$*
 .claude/
+
+# Raio-X: o programa tem repositório próprio e privado (github.com/andrev06s/raio-x),
+# e os exames guardam dados de clientes
+04 Produto/raio-x/

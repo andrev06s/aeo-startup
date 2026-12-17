@@ -55,7 +55,7 @@ A enxuta dá para fazer na mão no começo. A rigorosa só com equipe ou com aut
 - **A Murmur automatiza pelo app:** celular, IP móvel da cidade certa, conversa nova e sem memória [vídeo]. Não sabemos como eles fazem por dentro.
 - **Risco:** automatizar perguntas em massa no app vai contra os termos de uso da OpenAI e do Google. Pode aparecer verificação ("não sou um robô") e dar bloqueio da conta e do IP [Claude]. Risco já avisado; a decisão foi tentar pelo app.
 - **Custos a levantar:** aparelhos ou IP móvel por cidade, contas, manutenção quando o app muda de layout [Claude].
-- **Pendente:** definir como fazer.
+- **Proposta de 15/12/2026, a testar:** usar um serviço que coleta a resposta da tela do ChatGPT e do Google, em vez de montar celulares. O desenho completo, com preços e dúvidas, está em [Bot de metricas - desenho.md](../04%20Produto/Bot%20de%20metricas%20-%20desenho.md) [pesquisa + Claude].
 
 ---
 
